@@ -6,7 +6,7 @@ Staff Software Engineer with 15+ years building distributed systems. These days 
 
 - **Container live migration on Kubernetes** at [CAST AI](https://github.com/castai): moving running pods between nodes without restarts.
 - **Checkpoint/Restore (CRIU)** and the Linux plumbing behind it.
-- **Kubernetes upstream**: reviewing [KEP-5823: Pod-Level Checkpoint/Restore](https://github.com/kubernetes/enhancements/pull/5851).
+- **[Checkpoint/Restore in Kubernetes](https://kubernetes.io/docs/reference/node/kubelet-checkpoint-api/)**.
 - **AI coding agents and their tooling**: test infrastructure and agent harnesses for LLM coding agents.
 
 ## 🌟 Featured Projects (2026)
