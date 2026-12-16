@@ -28,8 +28,8 @@ Staff Software Engineer with 15+ years building distributed systems. These days 
 ## 🛠️ Tech Toolbox
 
 **Languages:** Rust | Go | C | TypeScript | C#  
-**Kubernetes and runtimes:** Kubernetes | CRIU | CNI | Helm | Terraform  
-**Linux:** namespaces | cgroups | ptys / devpts | inotify | TCP repair  
+**Kubernetes:** container runtimes | CRI | CNI | CSI | Helm | Terraform  
+**Linux:** CRIU / checkpoint-restore  
 **AI tooling:** coding agents | agent harnesses | LLM evals and test feedback loops  
 **Cloud:** AWS | Google Cloud | Azure
 
